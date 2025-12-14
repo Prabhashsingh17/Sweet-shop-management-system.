@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Frontend
+/frontend/build/
+/frontend/dist/
+/frontend/.next/
+/frontend/out/
+/frontend/.nuxt/
+dist/
+
+# Backend
+/backend/node_modules/
+/backend/dist/
+/backend/build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+mongo_data/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.cache/
+temp/
+tmp/
